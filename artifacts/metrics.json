@@ -1,0 +1,1424 @@
+{
+  "class_names": [
+    "Fresh",
+    "Insects_eaten_leaves",
+    "Leaf_curl",
+    "Leaf_spot",
+    "Predisposition",
+    "Yellow_vein_mosaic_virus"
+  ],
+  "best_val_acc": 0.9393939393939394,
+  "test_acc": 0.9326599326599326,
+  "test_loss": 0.5678350138744521,
+  "split_sizes": {
+    "train": 1386,
+    "val": 297,
+    "test": 297
+  },
+  "class_counts": {
+    "Fresh": 242,
+    "Insects_eaten_leaves": 395,
+    "Leaf_curl": 322,
+    "Leaf_spot": 330,
+    "Predisposition": 326,
+    "Yellow_vein_mosaic_virus": 365
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2948899210617484,
+      "train_acc": 0.6125541125541125,
+      "val_loss": 0.9646088490983854,
+      "val_acc": 0.7744107744107744
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9133960717340225,
+      "train_acc": 0.7950937950937951,
+      "val_loss": 0.8637004845872872,
+      "val_acc": 0.8080808080808081
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7608051367996403,
+      "train_acc": 0.8484848484848485,
+      "val_loss": 0.6464523261645024,
+      "val_acc": 0.9057239057239057
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6339707813221654,
+      "train_acc": 0.9199134199134199,
+      "val_loss": 0.5977358308304038,
+      "val_acc": 0.9292929292929293
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5935602301643008,
+      "train_acc": 0.9372294372294372,
+      "val_loss": 0.6143204656112876,
+      "val_acc": 0.9259259259259259
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.5873772360029674,
+      "train_acc": 0.9372294372294372,
+      "val_loss": 0.6072987430424802,
+      "val_acc": 0.9292929292929293
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.5710325907663177,
+      "train_acc": 0.9415584415584416,
+      "val_loss": 0.5734811732263276,
+      "val_acc": 0.9225589225589226
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5446024447636515,
+      "train_acc": 0.9552669552669553,
+      "val_loss": 0.594302505555779,
+      "val_acc": 0.936026936026936
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.5183216621521404,
+      "train_acc": 0.9733044733044733,
+      "val_loss": 0.5855942651478931,
+      "val_acc": 0.9393939393939394
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.5232189154040073,
+      "train_acc": 0.963924963924964,
+      "val_loss": 0.5772546198632982,
+      "val_acc": 0.9292929292929293
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.5066437779738961,
+      "train_acc": 0.9747474747474747,
+      "val_loss": 0.5771334947961749,
+      "val_acc": 0.9393939393939394
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.49406568329743666,
+      "train_acc": 0.9848484848484849,
+      "val_loss": 0.5721759330544006,
+      "val_acc": 0.9326599326599326
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.5021773150128892,
+      "train_acc": 0.974025974025974,
+      "val_loss": 0.5708015117581043,
+      "val_acc": 0.9326599326599326
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.49640272413669384,
+      "train_acc": 0.9797979797979798,
+      "val_loss": 0.5746229909084462,
+      "val_acc": 0.936026936026936
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.49354256868018387,
+      "train_acc": 0.9776334776334776,
+      "val_loss": 0.5743829862838642,
+      "val_acc": 0.9393939393939394
+    }
+  ],
+  "report": {
+    "Fresh": {
+      "precision": 0.8780487804878049,
+      "recall": 0.972972972972973,
+      "f1-score": 0.9230769230769231,
+      "support": 37.0
+    },
+    "Insects_eaten_leaves": {
+      "precision": 0.98,
+      "recall": 0.8305084745762712,
+      "f1-score": 0.8990825688073395,
+      "support": 59.0
+    },
+    "Leaf_curl": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 48.0
+    },
+    "Leaf_spot": {
+      "precision": 0.8245614035087719,
+      "recall": 0.94,
+      "f1-score": 0.8785046728971962,
+      "support": 50.0
+    },
+    "Predisposition": {
+      "precision": 0.9148936170212766,
+      "recall": 0.8775510204081632,
+      "f1-score": 0.8958333333333334,
+      "support": 49.0
+    },
+    "Yellow_vein_mosaic_virus": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 54.0
+    },
+    "accuracy": 0.9326599326599326,
+    "macro avg": {
+      "precision": 0.9329173001696422,
+      "recall": 0.936838744659568,
+      "f1-score": 0.932749583019132,
+      "support": 297.0
+    },
+    "weighted avg": {
+      "precision": 0.9372581221802356,
+      "recall": 0.9326599326599326,
+      "f1-score": 0.9327299147867756,
+      "support": 297.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      36,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      49,
+      0,
+      4,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      48,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      47,
+      3,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      43,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      54
+    ]
+  ],
+  "test_samples": [
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra239.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra109.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra130.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus033.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus157.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves252.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra164.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves144.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves368.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra282.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra008.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra131.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra286.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus163.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra005.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra039.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra108.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves284.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus297.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra294.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves233.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves018.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra118.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves158.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra224.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra214.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus270.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra291.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves068.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra117.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra042.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra292.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus079.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus060.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves095.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra038.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra130.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra054.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra028.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus298.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra058.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus331.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra254.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra035.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves097.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus320.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves027.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus316.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves277.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra270.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra164.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra202.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra145.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra047.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra178.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves161.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra225.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra078.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra047.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra122.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra148.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves363.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra216.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra292.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra003.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves169.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra089.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra308.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves046.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra086.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra209.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra232.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra276.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra198.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra197.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves035.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra305.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra089.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra098.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra135.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves370.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra297.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus204.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra014.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus344.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra133.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra237.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra139.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus327.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus208.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra005.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves174.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra029.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves075.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus164.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra168.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra279.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra150.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves298.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra264.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra321.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra244.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra213.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra242.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra180.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra035.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra239.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves037.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves305.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves155.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus251.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra017.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus307.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus120.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra059.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra117.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra161.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves263.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra046.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra233.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus027.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves006.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus022.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra313.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves365.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra226.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra164.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra307.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra228.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra023.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra050.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus196.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra203.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra145.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus064.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra102.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra039.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra190.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra063.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves128.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra193.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra190.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra008.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra240.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra107.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra138.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra173.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves359.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra296.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra097.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus318.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra229.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus193.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves264.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra227.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra094.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra087.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra038.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra220.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus024.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra293.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra153.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra088.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra062.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra232.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra044.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra092.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves333.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves342.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus285.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves253.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus326.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra215.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus012.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra047.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra211.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves369.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra261.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus275.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra129.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra144.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves340.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra042.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus007.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves112.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves286.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus179.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus099.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra013.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra199.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus210.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra217.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra230.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra059.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves317.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus050.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves280.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves338.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves387.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra032.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra259.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus147.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra136.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra246.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra083.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra265.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra060.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra132.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra035.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus288.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra068.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra215.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves308.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra023.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra146.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus353.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra222.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves104.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves009.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra156.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves389.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra093.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves135.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra259.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus306.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra022.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra250.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus195.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra201.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus274.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus021.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra325.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus032.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra134.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves354.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra236.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus009.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra167.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra001.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra113.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus015.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra001.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra010.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves191.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra125.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra287.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves360.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra006.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra085.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra228.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves227.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus004.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves049.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra301.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus222.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves038.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus242.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra057.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra053.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus041.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves140.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra090.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra083.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus199.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra119.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra132.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves380.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra111.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra212.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves039.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra173.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra130.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra227.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra168.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra273.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra240.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra014.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves131.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves362.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra208.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus017.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus181.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra172.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus075.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra101.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra181.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra237.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra252.jpg",
+      2
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra280.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves382.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Insects_eaten_leaves/Insects_eaten_leaves220.jpg",
+      1
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Yellow_vein_mosaic_virus/Yellow_vein_mosaic_virus088.jpg",
+      5
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Predisposition/Predisposition_Disease_of_Okra309.jpg",
+      4
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra058.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_spot/Leaf_spot_disease_of_okra084.jpg",
+      3
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Fresh/Fresh_Leaf_of_okra073.jpg",
+      0
+    ],
+    [
+      "/Users/kishoregadi/Desktop/okra/Okra Leaf Bangladesh/Root/Disease/Leaf_curl/Leaf_curl_disease_of_okra233.jpg",
+      2
+    ]
+  ]
+}
